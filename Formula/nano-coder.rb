@@ -6,23 +6,23 @@ class NanoCoder < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nanobpm/nano-coder/releases/download/v1.40.4/nano-coder-1.40.4-aarch64-apple-darwin.tar.gz"
-      sha256 "d11ddc66574aeeb903f5c1bbf0231a45cc1c7abbe21174a57e999eea3b905c58"
+      url "https://github.com/nanobpm/nano-coder/releases/download/v1.40.5/nano-coder-1.40.5-aarch64-apple-darwin.tar.gz"
+      sha256 "ee8a8ce4b07e6c51a8550b3695484f566f6e0856ae6a2da2697cc4b21b71547a"
     end
     on_intel do
-      url "https://github.com/nanobpm/nano-coder/releases/download/v1.40.4/nano-coder-1.40.4-x86_64-apple-darwin.tar.gz"
-      sha256 "546aab474469edd36fd1363485d1ce21c49ec602f9e0b27bcbeba6306b7b3e9f"
+      url "https://github.com/nanobpm/nano-coder/releases/download/v1.40.5/nano-coder-1.40.5-x86_64-apple-darwin.tar.gz"
+      sha256 "5847beca66565f9ac8ffcc091677b445b2719c04ddf0967f809a7384a5154198"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nanobpm/nano-coder/releases/download/v1.40.4/nano-coder-1.40.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b9e7353c9d7d0558d54bce942e436c27bdde3425f9b146bd923c85e3a79c9136"
+      url "https://github.com/nanobpm/nano-coder/releases/download/v1.40.5/nano-coder-1.40.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "95132efd7b9542412ea8cf7cb47fa3f257f1cf70fd299b38d264197a28cfe8c0"
     end
     on_intel do
-      url "https://github.com/nanobpm/nano-coder/releases/download/v1.40.4/nano-coder-1.40.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "26e4629faa51dbc4ea19aea76ea7c1d37e7c4f9483cd75e575517e0d7698f023"
+      url "https://github.com/nanobpm/nano-coder/releases/download/v1.40.5/nano-coder-1.40.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1692aae8594d523c86eb6fad1af70281d005b69be15e1d87e0c658824be0311f"
     end
   end
 
