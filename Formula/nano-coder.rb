@@ -6,23 +6,23 @@ class NanoCoder < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nanobpm/nano-coder/releases/download/v1.78.3/nano-coder-1.78.3-aarch64-apple-darwin.tar.gz"
-      sha256 "d0c735dea99c0b04f59e77149c6bd30beeae39cb745f815da66a0c4da6d62e0e"
+      url "https://github.com/nanobpm/nano-coder/releases/download/v1.78.4/nano-coder-1.78.4-aarch64-apple-darwin.tar.gz"
+      sha256 "c7980dd854fc4cee4e67c337766198e5aadd91006159d82f48350770c0fb7483"
     end
     on_intel do
-      url "https://github.com/nanobpm/nano-coder/releases/download/v1.78.3/nano-coder-1.78.3-x86_64-apple-darwin.tar.gz"
-      sha256 "30c0125320d10b7f8a72d5aeb0b703de62ea87953d5b2ccdd7c529b8fbeaafb4"
+      url "https://github.com/nanobpm/nano-coder/releases/download/v1.78.4/nano-coder-1.78.4-x86_64-apple-darwin.tar.gz"
+      sha256 "b589c1da3743f44eab7c35adb4fa6eb0d5d86e706ee6ce3c1fd66fcff81c0410"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nanobpm/nano-coder/releases/download/v1.78.3/nano-coder-1.78.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2b3270a8eae075590e38d027d8dd25a5a2a23b6a8cbc1b28fbedaf9e9b9c821d"
+      url "https://github.com/nanobpm/nano-coder/releases/download/v1.78.4/nano-coder-1.78.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "df78568099d5447668b416c9883d8172a3dd8474bb89081fab8833d0ed74921c"
     end
     on_intel do
-      url "https://github.com/nanobpm/nano-coder/releases/download/v1.78.3/nano-coder-1.78.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8041699fd0a1591811bd320d8e99cf45125707d67acb69a0d3704118fbf37036"
+      url "https://github.com/nanobpm/nano-coder/releases/download/v1.78.4/nano-coder-1.78.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b6da0d4b3af70edf8116b539c3612df68c77b1d7df7aafffcabdd1f3e521ecac"
     end
   end
 
